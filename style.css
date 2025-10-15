@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+.container {
+    max-width: 1110px;
+    margin: auto;
+}
+
+.header {
+    background: url(Header.png) center/cover no-repeat;
+    height: 700px;
+}
+
+.navbar {
+    background: #282828;
+    height: 65px;
+}
+
+.nav_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 65px;
+}
+
+.nav_left {
+    display: flex;
+    gap: 30px;
+}
+
+.nav_list {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: right;
+    color: white;
+    list-style: none;
+}
+
+.nav_right {
+    display: flex;
+    gap: 20px;
+}
+
+.nav_right svg {
+    color: white;
+    height: 20px;
+    width: 20px;
+}
+
+.hero_content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero_content h1 {
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 75px;
+    letter-spacing: 0%;
+    padding-top: 204px;
+    padding-bottom: 38px;
+    color: white;
+}
+
+.hero_content button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border-radius: 10px;
+    background: #FFFFFF;
+    text-wrap: nowrap;
+    width: 200px;
+    height: 50px;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #171718;
+    border: none;
+}
+
+.hero_content svg {
+    width: 20px;
+    height: 20px;
+}
+
+.main {
+    background: #151515;
+}
+
+.one_content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 33px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.one_left p {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    margin-top: 33px;
+}
+
+.one_right img {
+    width: 100%;
+}
+
+.two_content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-bottom: 50px;
+}
+
+.two_right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+}
+
+.three_content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    padding-bottom: 80px;
+}
+
+.left,
+.right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+
+.left {
+    text-align: right;
+}
+
+.center {
+    display: flex;
+    align-items: center;
+}
+
+.center::after {
+    content: "";
+    width: 60px;
+    background: #C4C4C4;
+    height: 1px;
+}
+
+.center::before {
+    content: "";
+    width: 60px;
+    background: #C4C4C4;
+    height: 1px;
+}
+
+.four_content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 55px;
+}
+
+.four_cart {
+    background: #FFFFFF;
+    width: 100%;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.four_cart h2 {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding-top: 15px;
+    margin-bottom: 10px;
+}
+
+.four_cart p {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.four_cart button {
+    width: 160px;
+    height: 34px;
+    background: #151515;
+    margin-bottom: 15px;
+    border: none;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: white;
+}
+
+.footer {
+    background: #282828;
+}
+
+.footer_content {
+    height: 215px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.f_imgs {
+    display: flex;
+    gap: 30px;
+}
